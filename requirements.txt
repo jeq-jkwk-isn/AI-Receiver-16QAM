@@ -1,0 +1,5 @@
+numpy
+matplotlib
+tensorflow>=2.12
+# Optional: NVIDIA Sionna (used automatically if installed, see src/sionna_generator.py)
+# sionna
